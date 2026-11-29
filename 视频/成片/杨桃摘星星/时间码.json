@@ -1,62 +1,62 @@
 {
-  "duration": 25.5,
-  "tail_start": 22.48,
+  "duration": 23.533333333333335,
+  "tail_start": 20.52,
   "lines": [
     {
       "index": 0,
       "speaker": "Vivian",
       "text": "不是说带我摘星星吗？",
       "start": 0.12,
-      "end": 2.36
+      "end": 2.04
     },
     {
       "index": 1,
       "speaker": "Ryan",
       "text": "到了。",
-      "start": 2.54,
-      "end": 3.34
+      "start": 2.22,
+      "end": 3.02
     },
     {
       "index": 2,
       "speaker": "Vivian",
       "text": "这不是杨桃吗？",
-      "start": 3.52,
-      "end": 4.56
+      "start": 3.2,
+      "end": 4.24
     },
     {
       "index": 3,
       "speaker": "Ryan",
       "text": "星星的整装版，自己切一下。",
-      "start": 4.8,
-      "end": 7.28
+      "start": 4.48,
+      "end": 6.96
     },
     {
       "index": 4,
       "speaker": "Vivian",
       "text": "别人的浪漫在天上。",
-      "start": 7.46,
-      "end": 9.7
+      "start": 7.14,
+      "end": 9.38
     },
     {
       "index": 5,
       "speaker": "Ryan",
       "text": "我的比较实在，挂树上。",
-      "start": 9.94,
-      "end": 14.36
+      "start": 9.62,
+      "end": 13.2
     },
     {
       "index": 6,
       "speaker": "Vivian",
       "text": "那先别摘，给我拍张照。",
-      "start": 14.54,
-      "end": 16.7
+      "start": 13.38,
+      "end": 15.54
     },
     {
       "index": 7,
       "speaker": "Ryan",
       "text": "明白，水果还没入口，朋友圈先尝鲜。",
-      "start": 16.94,
-      "end": 22.3
+      "start": 15.78,
+      "end": 20.34
     }
   ]
 }
