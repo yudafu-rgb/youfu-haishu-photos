@@ -1,0 +1,74 @@
+[
+  {
+    "start": 0,
+    "end": 2.54,
+    "source": "果园杨桃2.mp4",
+    "offset": 17.6,
+    "line": "不是说带我摘星星吗？",
+    "speaker": "Vivian"
+  },
+  {
+    "start": 2.54,
+    "end": 3.52,
+    "source": "果园杨桃.mp4",
+    "offset": 98,
+    "line": "到了。",
+    "speaker": "Ryan"
+  },
+  {
+    "start": 3.52,
+    "end": 4.8,
+    "source": "果园杨桃丰收.mp4",
+    "offset": 0.5,
+    "line": "这不是杨桃吗？",
+    "speaker": "Vivian"
+  },
+  {
+    "start": 4.8,
+    "end": 7.46,
+    "source": "果园杨桃.mp4",
+    "offset": 32.5,
+    "line": "星星的整装版，自己切一下。",
+    "speaker": "Ryan"
+  },
+  {
+    "start": 7.46,
+    "end": 9.94,
+    "source": "果园杨桃2.mp4",
+    "offset": 94,
+    "line": "别人的浪漫在天上。",
+    "speaker": "Vivian"
+  },
+  {
+    "start": 9.94,
+    "end": 14.54,
+    "source": "果园杨桃.mp4",
+    "offset": 168,
+    "line": "我的比较实在，挂树上。",
+    "speaker": "Ryan"
+  },
+  {
+    "start": 14.54,
+    "end": 16.94,
+    "source": "果园杨桃2.mp4",
+    "offset": 19,
+    "line": "那先别摘，给我拍张照。",
+    "speaker": "Vivian"
+  },
+  {
+    "start": 16.94,
+    "end": 22.48,
+    "source": "果园杨桃丰收.mp4",
+    "offset": 1.5,
+    "line": "明白，水果还没入口，朋友圈先尝鲜。",
+    "speaker": "Ryan"
+  },
+  {
+    "start": 22.48,
+    "end": 25.5,
+    "source": "04_视频/202609_QICX7987.mp4",
+    "offset": 4.0,
+    "line": null,
+    "speaker": "Vivian"
+  }
+]
