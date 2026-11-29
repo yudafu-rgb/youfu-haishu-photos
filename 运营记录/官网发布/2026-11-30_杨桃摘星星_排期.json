@@ -1,0 +1,18 @@
+{
+  "title": "说好摘星星，怎么进了果园？",
+  "user_approved": true,
+  "publish_at": "2026-11-30T20:00:00+08:00",
+  "publish_at_utc": "2026-11-30T12:00:00Z",
+  "publish_at_toronto": "2026-11-30T07:00:00-05:00",
+  "status": "已准备发布片段，频道尚未公开；单次任务11-30-20已建立",
+  "automation_id": "11-30-20",
+  "video_source": "视频/成片/杨桃摘星星/摘星星_审片版_v2_1080p.mp4",
+  "cover_source": "视频/成片/杨桃摘星星/封面_摘星星.jpg",
+  "video_sha256": "19940EB234A25F7893195E30BC066721D85686F8F8DEC1EA53FD64D1AC7F3465",
+  "video_destination": "docs/video/starfruit-stars.mp4",
+  "cover_destination": "docs/video/starfruit-stars.jpg",
+  "fragment": "运营记录/官网发布/2026-11-30_杨桃摘星星_发布片段.html",
+  "channel": "docs/shipin.html",
+  "marker": "approved-video:starfruit-stars-20261130",
+  "note": "用户已确认成片、本轮正文及北京时间11月30日20:00四平台预约。到点先去重再提交；阿里云15分钟拉取，仓库提交和正式站上线分记。"
+}
