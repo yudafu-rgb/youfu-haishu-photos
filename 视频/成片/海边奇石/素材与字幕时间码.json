@@ -1,0 +1,73 @@
+[
+  {
+    "start": 0,
+    "end": 1.3,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/07金鸡报晓.mp4",
+    "offset": 0,
+    "label": "金鸡报晓",
+    "words": "这位，负责“叫早”。",
+    "filter": "scale=1920:1080,crop=608:1080:0:0,scale=1080:1920"
+  },
+  {
+    "start": 1.3,
+    "end": 3,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/07金鸡报晓.mp4",
+    "offset": 10,
+    "label": "金鸡报晓",
+    "words": "这位，负责“叫早”。"
+  },
+  {
+    "start": 3.0,
+    "end": 5.58,
+    "source": "/mnt/c/Users/yudaf/AppData/Local/Temp/codex-clipboard-be25028d-ef02-40ba-ad60-acacd3b14ec6.png",
+    "offset": 0,
+    "still": true,
+    "words": "龙王洞？龙王也住这儿？",
+    "speaker": "Vivian",
+    "label": null
+  },
+  {
+    "start": 5.58,
+    "end": 8.2,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/09 龙王洞.mp4",
+    "offset": 20,
+    "still": false,
+    "words": "地址有了，在不在家不知道。",
+    "speaker": "Ryan",
+    "label": "龙王洞"
+  },
+  {
+    "start": 8.2,
+    "end": 9.16,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/09 龙王洞.mp4",
+    "offset": 24,
+    "still": false,
+    "words": "你问问。",
+    "speaker": "Vivian",
+    "label": null
+  },
+  {
+    "start": 9.16,
+    "end": 12.3,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/09 龙王洞.mp4",
+    "offset": 25,
+    "still": false,
+    "words": "我只有导航，没他微信。",
+    "speaker": "Ryan",
+    "label": null
+  },
+  {
+    "start": 12.3,
+    "end": 13.5,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/09 龙王洞.mp4",
+    "offset": 30
+  },
+  {
+    "start": 13.5,
+    "end": 16.5,
+    "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/04_视频/202609_QICX7987.mp4",
+    "offset": 1.0,
+    "ending": true,
+    "filter": "crop=iw:ih*0.80:0:0,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=brightness=0.015:saturation=1.03"
+  }
+]
