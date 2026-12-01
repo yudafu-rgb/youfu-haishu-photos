@@ -1,0 +1,21 @@
+{
+  "name": "08_镜头先吃饱_v3",
+  "bytes": 18306114,
+  "sha256": "29b4f1feef8418322280daa5dc91c25d83c8febd5b67fba596a72acecb9b6e19",
+  "audio_measurement": {
+    "input_i": "-18.50",
+    "input_tp": "-2.04",
+    "input_lra": "4.20",
+    "input_thresh": "-28.53",
+    "output_i": "-17.48",
+    "output_tp": "-2.09",
+    "output_lra": "2.90",
+    "output_thresh": "-27.48",
+    "normalization_type": "dynamic",
+    "target_offset": "1.48"
+  },
+  "video_streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 9175 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+  ],
+  "decode_exit_code": 0
+}

@@ -1,0 +1,21 @@
+{
+  "name": "01_海风有意见_v2",
+  "bytes": 18243820,
+  "sha256": "317b8d9a589705c27ad2c064c22200857f5d7bb6e7db34ea18d8590c1dd0a5ad",
+  "audio_measurement": {
+    "input_i": "-17.84",
+    "input_tp": "-1.98",
+    "input_lra": "11.60",
+    "input_thresh": "-28.32",
+    "output_i": "-16.51",
+    "output_tp": "-2.00",
+    "output_lra": "5.60",
+    "output_thresh": "-26.87",
+    "normalization_type": "dynamic",
+    "target_offset": "0.51"
+  },
+  "video_streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 8278 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+  ],
+  "decode_exit_code": 0
+}

@@ -1,0 +1,49 @@
+{
+  "status": "review_cut_pending_external_review",
+  "duration": 17.266666666666666,
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.9,
+      "source": "素材库/04_视频/客人体验_沙滩彩带舞.mp4",
+      "offset": 0,
+      "text": "不是说来放松吗？怎么还练上了？",
+      "speaker": "Vivian"
+    },
+    {
+      "start": 2.9,
+      "end": 8.4,
+      "source": "素材库/04_视频/客人体验_沙滩彩带舞.mp4",
+      "offset": 4,
+      "text": "我没练，海风一来，彩带自己上班了。",
+      "speaker": "Ryan"
+    },
+    {
+      "start": 8.4,
+      "end": 11.1,
+      "source": "素材库/04_视频/客人体验_沙滩彩带舞.mp4",
+      "offset": 10.5,
+      "text": "那你负责什么？",
+      "speaker": "Vivian"
+    },
+    {
+      "start": 11.1,
+      "end": 14.266666666666667,
+      "source": "素材库/04_视频/客人体验_沙滩彩带舞.mp4",
+      "offset": 15,
+      "text": "站稳，别让海风把我也安排了。",
+      "speaker": "Ryan"
+    },
+    {
+      "start": 14.266666666666667,
+      "end": 17.266666666666666,
+      "source": "素材库/04_视频/IMG_0624.MP4",
+      "offset": 18,
+      "text": [
+        "人来放松，",
+        "海风负责加戏。"
+      ],
+      "speaker": null
+    }
+  ]
+}

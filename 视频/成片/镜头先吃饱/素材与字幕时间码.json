@@ -1,0 +1,57 @@
+{
+  "status": "review_cut_pending_external_review",
+  "duration": 15.666666666666666,
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.46,
+      "source": "素材库/04_视频/周边_美食一条街.mp4",
+      "offset": 0,
+      "text": "说好拍风景，你怎么一直拍吃的？",
+      "speaker": "Vivian"
+    },
+    {
+      "start": 3.46,
+      "end": 4.4,
+      "source": "素材库/04_视频/周边_美食一条街.mp4",
+      "offset": 7.8,
+      "text": "拍了啊。",
+      "speaker": "Ryan"
+    },
+    {
+      "start": 4.4,
+      "end": 5.5,
+      "source": "素材库/04_视频/周边_美食一条街.mp4",
+      "offset": 9,
+      "text": "海呢？",
+      "speaker": "Vivian"
+    },
+    {
+      "start": 5.5,
+      "end": 11.166666666666666,
+      "source": "素材库/04_视频/周边_美食一条街.mp4",
+      "offset": 9.5,
+      "text": "在后面。先让镜头吃口热的。",
+      "speaker": "Ryan"
+    },
+    {
+      "start": 11.166666666666666,
+      "end": 12.666666666666666,
+      "source": "素材库/龙鼓沙滩小视频/05 海浪与阳光沙滩.mp4",
+      "offset": 5,
+      "text": null,
+      "speaker": null
+    },
+    {
+      "start": 12.666666666666666,
+      "end": 15.666666666666666,
+      "source": "素材库/04_视频/IMG_0624.MP4",
+      "offset": 50,
+      "text": [
+        "风景慢慢拍，",
+        "镜头先开饭。"
+      ],
+      "speaker": null
+    }
+  ]
+}
