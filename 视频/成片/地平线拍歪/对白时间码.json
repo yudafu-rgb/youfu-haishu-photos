@@ -1,0 +1,48 @@
+{
+  "duration": 22.98,
+  "brand_start": 19.78,
+  "lines": [
+    {
+      "i": 0,
+      "speaker": "Vivian",
+      "text": "你这海，怎么拍得像个下坡？",
+      "start": 0.12,
+      "end": 2.92
+    },
+    {
+      "i": 1,
+      "speaker": "Ryan",
+      "text": "别人拍海景，我拍海拔。",
+      "start": 3.1,
+      "end": 7.18
+    },
+    {
+      "i": 2,
+      "speaker": "Vivian",
+      "text": "手机拿正，重来。",
+      "start": 7.36,
+      "end": 9.36
+    },
+    {
+      "i": 3,
+      "speaker": "Ryan",
+      "text": "懂了，海不用扶，先扶我这技术。",
+      "start": 9.54,
+      "end": 12.74
+    },
+    {
+      "i": 4,
+      "speaker": "Vivian",
+      "text": "这张终于能发了。",
+      "start": 14.92,
+      "end": 16.6
+    },
+    {
+      "i": 5,
+      "speaker": "Ryan",
+      "text": "感谢大海，连续配合我返工六次。",
+      "start": 16.78,
+      "end": 19.5
+    }
+  ]
+}
