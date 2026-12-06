@@ -1,10 +1,10 @@
 {
   "status": "待Gemini实际审核",
-  "duration": 35.22,
+  "duration": 22.98,
   "shots": [
     {
       "start": 0,
-      "end": 4.46,
+      "end": 3.1,
       "source": "/mnt/c/Users/yudaf/Documents/Codex/2026-10-27/files-pasted-by-the-user-markdown/outputs/地平线拍歪/构图原帧.png",
       "offset": 0,
       "still": true,
@@ -14,14 +14,14 @@
         "speaker": "Vivian",
         "text": "你这海，怎么拍得像个下坡？",
         "start": 0.12,
-        "end": 4.28
+        "end": 2.92
       },
       "note": "拍照构图演示",
       "guide": true
     },
     {
-      "start": 4.46,
-      "end": 9.84,
+      "start": 3.1,
+      "end": 7.36,
       "source": "/mnt/c/Users/yudaf/Documents/Codex/2026-10-27/files-pasted-by-the-user-markdown/outputs/地平线拍歪/构图原帧.png",
       "offset": 0,
       "still": true,
@@ -30,15 +30,15 @@
         "i": 1,
         "speaker": "Ryan",
         "text": "别人拍海景，我拍海拔。",
-        "start": 4.46,
-        "end": 9.66
+        "start": 3.1,
+        "end": 7.18
       },
       "note": "拍照构图演示",
       "guide": true
     },
     {
-      "start": 9.84,
-      "end": 12.02,
+      "start": 7.36,
+      "end": 9.54,
       "source": "/mnt/c/Users/yudaf/Documents/Codex/2026-10-27/files-pasted-by-the-user-markdown/outputs/地平线拍歪/构图原帧.png",
       "offset": 0,
       "still": true,
@@ -47,32 +47,32 @@
         "i": 2,
         "speaker": "Vivian",
         "text": "手机拿正，重来。",
-        "start": 9.84,
-        "end": 11.84
+        "start": 7.36,
+        "end": 9.36
       },
       "note": "拍照构图演示",
       "guide": true
     },
     {
-      "start": 12.02,
-      "end": 20.76,
+      "start": 9.54,
+      "end": 14.92,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/02 沙滩全景.mp4",
-      "offset": 3.2,
+      "offset": 2.5,
       "still": false,
       "vf": "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=8",
       "line": {
         "i": 3,
         "speaker": "Ryan",
         "text": "懂了，海不用扶，先扶我这技术。",
-        "start": 12.02,
-        "end": 18.58
+        "start": 9.54,
+        "end": 12.74
       },
       "note": "退潮实拍｜分段剪辑",
       "guide": false
     },
     {
-      "start": 20.76,
-      "end": 22.62,
+      "start": 14.92,
+      "end": 16.78,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/11 研学滩涂与日落结尾.mp4",
       "offset": 26.0,
       "still": false,
@@ -81,15 +81,15 @@
         "i": 4,
         "speaker": "Vivian",
         "text": "这张终于能发了。",
-        "start": 20.76,
-        "end": 22.44
+        "start": 14.92,
+        "end": 16.6
       },
       "note": "海景补镜",
       "guide": false
     },
     {
-      "start": 22.62,
-      "end": 32.02,
+      "start": 16.78,
+      "end": 19.78,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/11 研学滩涂与日落结尾.mp4",
       "offset": 29.3,
       "still": false,
@@ -98,15 +98,15 @@
         "i": 5,
         "speaker": "Ryan",
         "text": "感谢大海，连续配合我返工六次。",
-        "start": 22.62,
-        "end": 31.74
+        "start": 16.78,
+        "end": 19.5
       },
       "note": "海景补镜",
       "guide": false
     },
     {
-      "start": 32.02,
-      "end": 35.22,
+      "start": 19.78,
+      "end": 22.98,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/04_视频/202609_QICX7987.mp4",
       "offset": 6.3,
       "still": false,
