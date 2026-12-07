@@ -1,0 +1,21 @@
+{
+  "duration": 24.166666666666668,
+  "body_end": 19.766666666666666,
+  "tail": [
+    {
+      "start": 19.766666666666666,
+      "end": 21.966666666666665,
+      "label": "民宿全景｜实拍照片",
+      "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/01_宣传精选/外景/园区全景_白天.jpg",
+      "motion": "photo gentle push-in 1.0 to 1.025"
+    },
+    {
+      "start": 21.966666666666665,
+      "end": 24.166666666666664,
+      "label": "菊花阁卧室｜实拍照片",
+      "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/兰楼菊花阁/卧室/兰楼菊花阁_卧室_12.jpg",
+      "motion": "photo gentle push-in 1.0 to 1.025"
+    }
+  ],
+  "audio": "same six voice recordings, remixed only to extend BGM to new tail"
+}
