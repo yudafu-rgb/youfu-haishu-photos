@@ -1,5 +1,5 @@
 {
-  "duration": 21.766666666666666,
+  "duration": 20.4,
   "shots": [
     {
       "start": 0,
@@ -10,7 +10,7 @@
       "line": {
         "i": 0,
         "speaker": "Vivian",
-        "text": "你蹲这儿，跟小螃蟹聊什么？",
+        "text": "你蹲这儿，跟这小住户聊什么？",
         "start": 0.13333333333333333,
         "end": 2.533333333333333
       },
@@ -20,24 +20,24 @@
     },
     {
       "start": 2.7,
-      "end": 6.233333333333333,
+      "end": 4.866666666666666,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/04_视频/周边_赶海收获.mp4",
       "offset": 0.2,
       "still": false,
       "line": {
         "i": 1,
         "speaker": "Ryan",
-        "text": "问它愿不愿意跟我搬家。",
+        "text": "问问它，愿不愿意跟我搬家。",
         "start": 2.7,
-        "end": 6.0600000000000005
+        "end": 4.7
       },
-      "label": "往期实拍｜情景对白",
+      "label": "分时段实拍｜情景对白",
       "top": true,
       "ending": false
     },
     {
-      "start": 6.233333333333333,
-      "end": 8.166666666666666,
+      "start": 4.866666666666666,
+      "end": 6.8,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/06 礁石滩涂.mp4",
       "offset": 7.2,
       "still": false,
@@ -45,16 +45,16 @@
         "i": 2,
         "speaker": "Vivian",
         "text": "人家本来就住海边。",
-        "start": 6.233333333333333,
-        "end": 7.993333333333333
+        "start": 4.866666666666666,
+        "end": 6.626666666666666
       },
-      "label": "往期实拍｜情景对白",
+      "label": "分时段实拍｜情景对白",
       "top": false,
       "ending": false
     },
     {
-      "start": 8.166666666666666,
-      "end": 12.013366666666666,
+      "start": 6.8,
+      "end": 10.646700000000001,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/04_视频/周边_赶海收获.mp4",
       "offset": 3.9,
       "still": false,
@@ -62,27 +62,27 @@
         "i": 3,
         "speaker": "Ryan",
         "text": "懂了，我是来度假的，它是本地业主。",
-        "start": 8.166666666666666,
-        "end": 11.846666666666666
+        "start": 6.8,
+        "end": 10.48
       },
-      "label": "往期实拍｜情景对白",
+      "label": "分时段实拍｜情景对白",
       "top": true,
       "ending": false
     },
     {
-      "start": 12.013366666666666,
-      "end": 13.033333333333333,
+      "start": 10.646700000000001,
+      "end": 11.666666666666666,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/04 岩缝与潮汐池.mp4",
       "offset": 13.5,
       "still": false,
       "line": null,
-      "label": "退潮海岸补镜｜情景剪辑",
+      "label": "分时段实拍｜情景对白",
       "top": false,
       "ending": false
     },
     {
-      "start": 13.033333333333333,
-      "end": 14.0,
+      "start": 11.666666666666666,
+      "end": 12.633333333333333,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/04 岩缝与潮汐池.mp4",
       "offset": 14,
       "still": false,
@@ -90,16 +90,16 @@
         "i": 4,
         "speaker": "Vivian",
         "text": "那还带走？",
-        "start": 13.033333333333333,
-        "end": 13.833333333333334
+        "start": 11.666666666666666,
+        "end": 12.466666666666667
       },
-      "label": "往期实拍｜情景对白",
+      "label": "分时段实拍｜情景对白",
       "top": false,
       "ending": false
     },
     {
-      "start": 14.0,
-      "end": 17.366666666666667,
+      "start": 12.633333333333333,
+      "end": 16.0,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/龙鼓沙滩小视频/06 礁石滩涂.mp4",
       "offset": 12.2,
       "still": false,
@@ -107,16 +107,16 @@
         "i": 5,
         "speaker": "Ryan",
         "text": "不了，参观完样板间，我先退房。",
-        "start": 14.0,
-        "end": 17.2
+        "start": 12.633333333333333,
+        "end": 15.833333333333332
       },
-      "label": "分时段海岸补镜｜情景对白",
+      "label": "分时段实拍｜情景对白",
       "top": false,
       "ending": false
     },
     {
-      "start": 17.366666666666667,
-      "end": 19.566666666666666,
+      "start": 16.0,
+      "end": 18.2,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/01_宣传精选/外景/外观_蓝楼.jpg",
       "offset": 0,
       "still": true,
@@ -126,8 +126,8 @@
       "ending": true
     },
     {
-      "start": 19.566666666666666,
-      "end": 21.766666666666666,
+      "start": 18.2,
+      "end": 20.4,
       "source": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/兰楼菊花阁/卧室/兰楼菊花阁_卧室_08.jpg",
       "offset": 0,
       "still": true,
@@ -137,5 +137,11 @@
       "ending": true
     }
   ],
-  "opening_original": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/01_宣传精选/周边/景点/周边_景点_21_赶海_客人实拍.jpg"
+  "opening_original": "/mnt/c/Users/yudaf/Pictures/福州金鸡度假村/01_宣传精选/周边/景点/周边_景点_21_赶海_客人实拍.jpg",
+  "version": "v3",
+  "status": "Gemini实际v2音画复审及v3字幕补核完成，待用户定稿，未发布",
+  "second_bubble_manual_lines": [
+    "问问它，",
+    "愿不愿意跟我搬家。"
+  ]
 }
