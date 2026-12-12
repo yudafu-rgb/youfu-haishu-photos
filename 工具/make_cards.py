@@ -52,6 +52,27 @@ def cover(name, photo, title, sub, pal):
     im.save(os.path.join(OUT, name + '.jpg'), quality=90)
 
 
+def text_cover(name, kicker, title, sub):
+    """没有合适实拍图的节日封面：红底大字，像年画/春联。"""
+    red, gold, cream = (168, 32, 28), (236, 196, 120), (255, 244, 228)
+    im = Image.new('RGB', (W, H), red)
+    d = ImageDraw.Draw(im)
+    d.rectangle((40, 40, W - 40, H - 40), outline=gold, width=6)
+    d.rectangle((60, 60, W - 60, H - 60), outline=gold, width=2)
+    fk = f(SANSB, 48)
+    d.rounded_rectangle(((W - d.textlength(kicker, font=fk)) / 2 - 36, 230, (W + d.textlength(kicker, font=fk)) / 2 + 36, 316), 43, fill=gold)
+    d.text(((W - d.textlength(kicker, font=fk)) / 2, 242), kicker, font=fk, fill=red)
+    ft = f(SERIF, 132)
+    lines = title.split('\n')
+    y = (H - len(lines) * 170) // 2 + 20
+    for ln in lines:
+        d.text(((W - d.textlength(ln, font=ft)) / 2, y), ln, font=ft, fill=cream)
+        y += 170
+    fs = f(SANS, 46)
+    d.text(((W - d.textlength(sub, font=fs)) / 2, H - 300), sub, font=fs, fill=gold)
+    im.save(os.path.join(OUT, name + '.jpg'), quality=90)
+
+
 def card(name, head, rows, pal, foot='福州 · 琅岐岛'):
     """rows: list of (label, text)；label 为空则整行正文。"""
     im = Image.new('RGB', (W, H), pal['bg'])
@@ -109,18 +130,18 @@ def main():
     ], SEA)
     # 34 春节包栋
     cover('34_1_封面', '兰楼菊花阁/客厅公区/兰楼菊花阁_客厅公区_25.jpg', '过年回老家住不下？\n一家人包一栋', '海边别墅 · 一大家子过个松快年', FEST)
-    card('34_2_提醒', '春节来住\n提前知道', [
-        ('住得下', '兰楼一栋 5 间房、9 张床，可住 18 人左右；三栋一楼都有卧室'),
+    card('34_2_提醒', '一大家子过年\n先知道这几点', [
+        ('住得下', '一栋能住下十几口人；三栋一楼都有卧室，爸妈不用爬楼'),
         ('年夜饭', '包栋可以用厨房，自己做一桌'),
         ('吃饭', '岛上和度假村饭店大多除夕到初三左右关门，这几天提前备好'),
         ('去哪玩', '正月初十长乐厚福村游神，开车约 30 分钟'),
     ], FEST)
     # 35 腊八年俗时间表
-    cover('35_1_封面', '宣传精选/外景/宣传精选_外景_01.jpg', '腊八一过就是年\n福州年俗时间表', '从腊月过到正月廿九', FEST)
+    text_cover('35_1_封面', '腊八 · 1月15日', '福州人的年\n有多长？', '一张时间表：从腊八过到正月廿九')
     card('35_2_腊月', '腊月', [
         ('腊八 · 1月15日', '喝碗腊八粥，开始备年货'),
         ('廿四 · 1月31日', '福州小年，祭灶，吃灶糖灶饼'),
-        ('除夕 · 2月5日', '一家人团圆'),
+        ('除夕 · 2月5日', '一家人团圆（今年腊月 29 天，廿九就是除夕）'),
     ], FEST, foot='老习俗各家讲究不同，以当地为准')
     card('35_3_正月', '正月', [
         ('初十 · 2月15日', '长乐潭头厚福村游神'),
@@ -137,7 +158,7 @@ def main():
         ('注意', '看潮汐，退潮了再去，涨潮前回来；冷了回屋开暖风'),
     ], SEA)
     # 37 游神时间表
-    cover('37_1_封面', '宣传精选/外景/宣传精选_外景_05.jpg', '2027 长乐厚福游神\n时间表来了', '从琅岐岛开车约 30 分钟', FEST)
+    text_cover('37_1_封面', '2027 · 福州长乐', '厚福游神\n时间表来了', '正月初十 2/15 · 正月廿六 3/3')
     card('37_2_时间表', '两场游神\n记下来', [
         ('第一场', '正月初十 · 2月15日（周一）'),
         ('第二场', '正月廿六 · 3月3日（周三），人少一些'),
@@ -150,7 +171,7 @@ def main():
         ('住', '头一天住海边，第二天一早出发'),
     ], FEST)
     # 38 小年
-    cover('38_1_封面', '宣传精选/外景/宣传精选_外景_06.jpg', '福州小年\n为什么是廿四？', '今年是 1 月 31 日', FEST)
+    text_cover('38_1_封面', '腊月廿四 · 1月31日', '福州小年\n为什么是廿四？', '官三、民四、船家五')
     card('38_2_官三民四', '官三、民四\n船家五', [
         ('官家', '腊月廿三祭灶'),
         ('百姓', '腊月廿四祭灶，福州小年就落在这天'),
