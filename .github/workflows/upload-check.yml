@@ -26,7 +26,8 @@ jobs:
           python3 工具/check_uploads.py ${{ github.event.before }} ${{ github.sha }} > result.txt; code=$?
           cat result.txt
           echo "code=$code" >> "$GITHUB_OUTPUT"
-      - if: steps.check.outputs.code != '0'
+          grep -q '^ - ' result.txt && echo "found=yes" >> "$GITHUB_OUTPUT" || true
+      - if: steps.check.outputs.code != '0' && steps.check.outputs.found == 'yes'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
