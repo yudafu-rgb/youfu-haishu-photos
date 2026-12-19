@@ -28,7 +28,6 @@
   "url": "https://youfuhaishu.com/",
   "image": ["https://youfuhaishu.com/img/hero.jpg", "https://youfuhaishu.com/img/aerial.jpg", "https://youfuhaishu.com/img/day.jpg"],
   "telephone": ["+86-13705088479", "+86-13799968379"],
-  "priceRange": "¥388 - ¥2988",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "龙鼓度假村101号（金鸡度假中心内）",
@@ -70,6 +69,9 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {"@type": "Question", "name": "有福海墅的入住和退房时间是？", "acceptedAnswer": {"@type": "Answer", "text": "14:00以后入住，12:00以前退房。"}},
+    {"@type": "Question", "name": "有福海墅超出人数怎么收费？", "acceptedAnswer": {"@type": "Answer", "text": "双床房基础3人、大床房基础2人，超出部分每人每晚加50元（整栋按每间房逐间算）；12岁以下儿童不算人数，不收加人费；不提供加床。"}},
+    {"@type": "Question", "name": "有福海墅可以带宠物吗？可以吸烟吗？", "acceptedAnswer": {"@type": "Answer", "text": "宠物不进房间，可以待在外面花园；房内禁烟。"}},
     {"@type": "Question", "name": "有福海墅停车收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "住客停车全程免费。进门时看到的收费提示不用管，由度假村统一结算；退房前到前台扫码核销车牌即可开出。"}},
     {"@type": "Question", "name": "有福海墅包栋可以用厨房吗？有烧烤吗？", "acceptedAnswer": {"@type": "Answer", "text": "包栋和长住客人可以用餐厅自己做饭；烧烤架免费，食材和炭自带。"}},
     {"@type": "Question", "name": "有福海墅怎么过去？", "acceptedAnswer": {"@type": "Answer", "text": "福州市区开车约40分钟，长乐机场约30分钟（33km高速），福州站/福州南站约40分钟。地址：福州市马尾区琅岐镇龙鼓度假村101号（金鸡度假中心内）。"}}
@@ -101,14 +103,21 @@ var _hmt = _hmt || [];
   <div class="bar">
     <a class="brand" href="#top" aria-label="有福海墅 首页"><img src="img/logo.png" alt="有福海墅">有福海墅</a>
     <nav aria-label="页面导航">
-    <a href="./" aria-current="page">首页</a>
-    <a href="#rooms">三栋别墅</a>
-    <a href="price.html">房价</a>
-    <a href="booking.html">预订</a>
-    <a href="guide/">潮汛攻略</a>
-    <a href="#reviews">住客评价</a>
-    <a href="en/">English</a>
-  </nav>
+      <a href="#rooms">房型</a>
+      <a href="#villa">别墅</a>
+      <a href="#around">周边玩乐</a>
+      <a href="#reviews">住客评价</a>
+      <a href="#group">包栋</a>
+      <a href="shipin.html">视频</a>
+      <a href="yinyue.html">原创音乐</a>
+      <a href="jianshen.html">健身</a>
+      <a href="yangsheng.html">养生</a>
+      <a href="guide/">琅岐攻略</a>
+      <a href="fz/">福州攻略</a>
+      <a href="price.html">房价</a>
+      <a href="#book">预订</a>
+      <a class="lang" href="en/" lang="en">English</a>
+    </nav>
   </div>
   <div class="inner" id="top">
     <h1 class="vert">有福海墅<small>福州琅岐岛海边别墅民宿</small></h1>
@@ -225,8 +234,8 @@ var _hmt = _hmt || [];
         <img src="img/day.jpg" alt="有福海墅别墅外观和门前的花坛，白天" loading="lazy">
         <div>
           <h3>整栋别墅</h3>
-          <div class="facts">5 间房 · 9 张床 · 5 间独立卫浴 · 一般住 18 人左右</div>
-          <p>三层整栋给你们一家用：一楼麻将牌桌，二楼茶室、榻榻米和健身房（在红花阁，三栋共用），三楼天台。包栋客人可以用餐厅自己做饭，烧烤架免费用。</p>
+          <div class="facts">5 间房 · 9 张床 · 一般住 18 人左右</div>
+          <p>三层整栋给你们一家用：一楼麻将牌桌，二楼茶室、榻榻米和健身房，三楼天台。包栋客人可以用餐厅自己做饭，烧烤架免费用。</p>
           <p>家庭聚会、同学会、公司团建都合适。超出基础人数的每人每晚加 50 元，12 岁以下儿童不算人数；不提供加床。</p>
         </div>
       </article>
@@ -269,7 +278,7 @@ var _hmt = _hmt || [];
       <div class="floor">
         <img src="img/tatami.jpg" alt="有福海墅二楼榻榻米区：大片榻榻米、花朵坐垫和绿植，窗外是树" loading="lazy">
         <h3>二楼</h3>
-        <p>木茶桌的茶室、榻榻米、健身房（在红花阁，三栋共用）。茶室备了茉莉花茶，可以免费尝一尝。</p>
+        <p>木茶桌的茶室、榻榻米、健身房。茶室备了茉莉花茶，可以免费尝一尝。</p>
       </div>
       <div class="floor">
         <img src="img/roof.jpg" alt="有福海墅三楼天台：一张长桌和一把遮阳伞，背后是树和天空" loading="lazy">
@@ -294,7 +303,7 @@ var _hmt = _hmt || [];
     <div class="gym">
       <div class="gym-text">
         <h3>健身房</h3>
-        <p>二楼有一间玻璃隔出来的健身房（在红花阁，三栋共用）：跑步机、可调健身凳和哑铃。出差、长住的客人不用出门也能练一练。</p>
+        <p>二楼有一间玻璃隔出来的健身房：跑步机、可调健身凳和哑铃。出差、长住的客人不用出门也能练一练。</p>
       </div>
       <img src="img/gym1.jpg" alt="有福海墅健身房：玻璃门隔开，里面有跑步机和健身器械" loading="lazy">
       <img src="img/gym2.jpg" alt="有福海墅健身房：窗边的跑步机，旁边是榻榻米" loading="lazy">
@@ -421,9 +430,9 @@ var _hmt = _hmt || [];
     </div>
     <p>摘自住客在途家、同程等平台留下的公开点评，原话照录，昵称按平台打码显示。</p>
     <div class="reviews">
-      
-      
-      
+      <figure class="review"><blockquote>「出门就是沙滩」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
+      <figure class="review"><blockquote>「独栋别墅，上下两层，空调优秀」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
+      <figure class="review"><blockquote>「宽敞的院子，停车方便还免费」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
       <figure class="review"><blockquote>「我们小伙伴一起住的特别开心，会推荐朋友来」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
       <figure class="review"><blockquote>「附近是沙滩，有滩涂和礁石小山，很多小小的螃蟹，孩子喜欢」</blockquote><figcaption>石* · 同程 · 2025-08</figcaption></figure>
       <figure class="review"><blockquote>「房东超级贴心，给了详细的周边美食攻略，还贴心准备了儿童餐具，太适合带娃家庭了」</blockquote><figcaption>C***1 · 2025-12</figcaption></figure>
@@ -488,6 +497,9 @@ var _hmt = _hmt || [];
 <section id="faq">
   <div class="wrap">
     <h2>常见问题</h2>
+    <details><summary>入住和退房时间是？</summary><p>14:00以后入住，12:00以前退房。</p></details>
+    <details><summary>超出人数怎么收费？</summary><p>双床房基础3人、大床房基础2人，超出部分每人每晚加50元（整栋按每间房逐间算）；12岁以下儿童不算人数，不收加人费；不提供加床。</p></details>
+    <details><summary>可以带宠物吗？可以吸烟吗？</summary><p>宠物不进房间，可以待在外面花园；房内禁烟。</p></details>
     <details><summary>停车收费吗？</summary><p>住客停车全程免费。进门时看到的收费提示不用管，由度假村统一结算；退房前到前台扫码核销车牌即可开出。</p></details>
     <details><summary>包栋可以用厨房吗？有烧烤吗？</summary><p>包栋和长住客人可以用餐厅自己做饭；烧烤架免费，食材和炭自带。</p></details>
     <details><summary>怎么过去？</summary><p>福州市区开车约40分钟，长乐机场约30分钟（33km高速），福州站/福州南站约40分钟。地址：福州市马尾区琅岐镇龙鼓度假村101号（金鸡度假中心内）。</p></details>
@@ -528,7 +540,6 @@ var _hmt = _hmt || [];
     <span>有福海墅 · 福州开发区金鸡度假有限公司</span>
     <span>福建省福州市马尾区琅岐镇龙鼓度假村101号</span>
   </div>
-  <div class="wrap" style="justify-content:center;margin-top:12px"><a href="jianshen.html">健身</a> · <a href="yangsheng.html">养生</a></div>
   <div class="wrap" style="justify-content:center;margin-top:12px"><a href="http://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026044308号</a></div>
   <div class="wrap" style="justify-content:center;margin-top:12px"><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=35010502000490" target="_blank" rel="noopener">闽公网安备35010502000490号</a></div>
 </footer>
