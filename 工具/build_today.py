@@ -136,11 +136,11 @@ def moon(d):
     obs.date = start
     m = ephem.Moon(start + dt.timedelta(hours=12))
     illum = round(m.phase)
-    nxt_new = ephem.next_new_moon(start).datetime()
-    prev_new = ephem.previous_new_moon(start).datetime()
-    age = (start - prev_new).total_seconds() / 86400
-    waxing = age < (nxt_new - prev_new).total_seconds() / 172800
-    if illum >= 97:
+    noon = start + dt.timedelta(hours=12)
+    prev_new = ephem.previous_new_moon(noon).datetime()
+    waxing = noon < ephem.next_full_moon(prev_new).datetime()  # 新月到满月之间是「盈」
+    full_day = (ephem.next_full_moon(start - dt.timedelta(days=2)).datetime() + dt.timedelta(hours=TZ)).date()
+    if full_day == d:  # 满月只标在真正满月那一天，前后几天亮面也很大，但算盈凸/亏凸
         name = '满月'
     elif illum <= 3:
         name = '新月'
@@ -263,7 +263,7 @@ def notices(today):
         out.append('<b>琅岐采摘</b>：现在能摘' + '、'.join(now) + '。<a href="/guide/caizhai.html">哪里摘、怎么收费</a>')
     sea = [n for n, a, b, _, _ in SEAFOOD if in_season(md_, a, b)]
     if sea:
-        out.append('<b>红蟳当季</b>：' + '、'.join(sea) + '正肥，联系我们前台帮忙以最优惠价格代买。')
+        out.append('<b>红蟳当季</b>：' + '、'.join(sea) + '正肥，前台可以帮忙代买，价格按当天码头行情。')
     if m in (6, 7, 8, 9):
         out.append('<b>夏天海边晒</b>：记得防晒、带帽子，白天太晒就傍晚再去沙滩。')
     if m in (12, 1, 2):
@@ -366,8 +366,8 @@ def build_caizhai(today):
     for mo in range(1, 13):
         names = [n.split('（')[0] for n, a, b, _, _ in PICKING
                  if any(in_season(mo * 100 + d, a, b) for d in (1, 15, 28))]
-        cards.append(f'<div class="{"now" if mo == today.month else ""}"><b>{mo} 月{"（本月）" if mo == today.month else ""}</b>'
-                     f'{"、".join(names) or "—"}</div>')
+        cards.append(f'<div class="{"now" if mo == today.month else ""}"><b>{mo} 月</b>'
+                     f'{"、".join(names) or "岛上暂时没有采摘，可以赶海、看日出"}</div>')
     rows = '\n'.join(f"<div><b>{n}</b>{mon_range(a, b)}<br>📍 {place}<br><small>{note}</small></div>"
                      for n, a, b, place, note in PICKING)
     sea = '、'.join(f"{n}（{mon_range(a, b)}）" for n, a, b, _, _ in SEAFOOD)
@@ -380,7 +380,7 @@ def build_caizhai(today):
 {chr(10).join(cards)}
     </div>
 
-<h2>去哪摘、怎么收费</h2>
+<h2>去哪摘、怎么称重</h2>
 <div class="pick">
 {rows}
 </div>

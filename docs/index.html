@@ -6,6 +6,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>有福海墅_福州琅岐岛海边民宿_别墅包栋·团建聚会</title>
   <link rel="canonical" href="https://youfuhaishu.com/">
+  <link rel="alternate" hreflang="zh-CN" href="https://youfuhaishu.com/">
+  <link rel="alternate" hreflang="en" href="https://youfuhaishu.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://youfuhaishu.com/">
 <meta name="description" content="有福海墅是福州琅岐岛龙鼓度假村（金鸡度假中心）里的海边别墅民宿。门口就是沙滩，退潮可以赶海；可订单间，也可整栋包下，适合家庭聚会、公司团建、同学聚会。">
 <meta property="og:title" content="有福海墅_福州琅岐岛海边民宿_别墅包栋·团建聚会">
 <meta property="og:description" content="门口就是沙滩，退潮可以赶海。可订单间，也可整栋包下，适合家庭聚会、公司团建。">
@@ -17,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <script src="daily.js"></script>
-<link rel="stylesheet" href="style.css?v=20261021">
+<link rel="stylesheet" href="style.css?v=20261221">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,6 +40,7 @@
     "addressCountry": "CN"
   },
   "geo": {"@type": "GeoCoordinates", "latitude": 26.063260, "longitude": 119.637902},
+  "priceRange": "¥388–¥2988",
   "checkinTime": "14:00",
   "checkoutTime": "12:00",
   "petsAllowed": false,
@@ -47,7 +51,7 @@
     {"@type": "LocationFeatureSpecification", "name": "电视 / 投影（红花阁为投影）"},
     {"@type": "LocationFeatureSpecification", "name": "一楼麻将桌、牌桌"},
     {"@type": "LocationFeatureSpecification", "name": "二楼茶室（免费茉莉花茶）、榻榻米"},
-    {"@type": "LocationFeatureSpecification", "name": "二楼健身房（跑步机、可调健身凳、哑铃）"},
+    {"@type": "LocationFeatureSpecification", "name": "健身房（红花阁二楼，三栋共用；跑步机、可调健身凳、哑铃）"},
     {"@type": "LocationFeatureSpecification", "name": "三楼天台户外桌椅"},
     {"@type": "LocationFeatureSpecification", "name": "K歌音箱"},
     {"@type": "LocationFeatureSpecification", "name": "免费烧烤架（食材、炭自带）"},
@@ -60,7 +64,7 @@
     {"@type": "HotelRoom", "name": "海边大床房", "description": "一楼，1张大床，独立卫浴，基础2人。出门几步就是花园，往前走就到沙滩。", "occupancy": {"@type": "QuantitativeValue", "maxValue": 2}},
     {"@type": "HotelRoom", "name": "二楼海景双床房", "description": "二楼（201、202 两间），2张1.5米床，独立卫浴，二楼高、前面没什么遮挡，在房间里就能看到海，基础3人，带小孩的一家三口住刚好。", "occupancy": {"@type": "QuantitativeValue", "maxValue": 3}},
     {"@type": "HotelRoom", "name": "一楼双床房", "description": "一楼，2张床，独立卫浴，进出方便，离麻将桌和花园最近，基础3人。", "occupancy": {"@type": "QuantitativeValue", "maxValue": 3}},
-    {"@type": "HotelRoom", "name": "整栋别墅（包栋）", "description": "5间房、9张床，一般住18人左右。三层独用：一楼客厅麻将桌，二楼茶室、榻榻米、健身房，三楼天台。超出基础人数每人每晚加50元，12岁以下儿童不算人数。", "occupancy": {"@type": "QuantitativeValue", "maxValue": 18}}
+    {"@type": "HotelRoom", "name": "整栋别墅（包栋）", "description": "5间房、9张床，整栋价含14人，最多住18人左右。三层独用：一楼客厅麻将桌，二楼茶室、榻榻米，三楼天台；健身房在红花阁二楼，三栋共用。超出14人每人每晚加50元，12岁以下儿童不算人数。", "occupancy": {"@type": "QuantitativeValue", "maxValue": 18}}
   ]
 }
 </script>
@@ -145,8 +149,9 @@ var _hmt = _hmt || [];
   var html = '';
   if (sun) {
     html += '<span class="ph-item" style="display:flex;gap:10px;align-items:center">'
-      + '<img src="/img/sunrise.jpg" alt="日出" loading="lazy" width="96" height="64" style="width:96px;height:64px;object-fit:cover;border-radius:8px;flex:none">'
-      + '<span>今日日出 ' + sun.rise + ' · 日落 ' + sun.sset + ' · ' + sun.tide + '（' + sun.note + '） <a href="/guide/today.html">看今日详情</a>（AI 示意图）</span></span>';
+      + '<span style="position:relative;flex:none;width:96px;height:64px"><img src="/img/sunrise.jpg" alt="日出（AI 示意图）" loading="lazy" width="96" height="64" style="width:96px;height:64px;object-fit:cover;border-radius:8px;display:block">'
+      + '<span style="position:absolute;left:4px;bottom:4px;font-size:10px;line-height:1;padding:2px 4px;border-radius:4px;background:rgba(0,0,0,.55);color:#fff">AI 示意图</span></span>'
+      + '<span>今日日出 ' + sun.rise + ' · 日落 ' + sun.sset + ' · ' + sun.tide + '（' + sun.note + '） <a href="/guide/today.html">看今日详情</a></span></span>';
   }
   var notes = (window.YF && window.YF.notes) || ['今天几点日出日落、是不是大潮？<a href="/guide/today.html">看今日日出日落和潮汛</a>'];
   if (notes.length > 1) notes = notes.slice(0, -1);  // 有具体提示时，不再显示通用的「看今日日落」那条
@@ -201,7 +206,7 @@ var _hmt = _hmt || [];
     </div>
     <div class="price-hint">
       <span class="ph-item"><b>单间</b>平日 <strong>¥388</strong> 起</span>
-      <span class="ph-item"><b>整栋包栋</b>平日 <strong>¥1798</strong> 起<em>18 人约 ¥100/人</em></span>
+      <span class="ph-item"><b>整栋包栋</b>平日 <strong>¥1798</strong> 起<em>含 14 人，18 人约 ¥111/人</em></span>
       <span class="ph-note">周末、节假日上浮，春节另计</span>
       <a class="ph-link" href="price.html">看完整房价 →</a>
     </div>
@@ -234,8 +239,8 @@ var _hmt = _hmt || [];
         <img src="img/day.jpg" alt="有福海墅别墅外观和门前的花坛，白天" loading="lazy">
         <div>
           <h3>整栋别墅</h3>
-          <div class="facts">5 间房 · 9 张床 · 一般住 18 人左右</div>
-          <p>三层整栋给你们一家用：一楼麻将牌桌，二楼茶室、榻榻米和健身房，三楼天台。包栋客人可以用餐厅自己做饭，烧烤架免费用。</p>
+          <div class="facts">5 间房 · 9 张床 · 整栋价含 14 人 · 最多住 18 人左右</div>
+          <p>三层整栋给你们一家用：一楼麻将牌桌，二楼茶室、榻榻米，三楼天台；健身房在红花阁二楼，三栋共用。包栋客人可以用餐厅自己做饭，烧烤架免费用。</p>
           <p>家庭聚会、同学会、公司团建都合适。超出基础人数的每人每晚加 50 元，12 岁以下儿童不算人数；不提供加床。</p>
         </div>
       </article>
@@ -278,7 +283,7 @@ var _hmt = _hmt || [];
       <div class="floor">
         <img src="img/tatami.jpg" alt="有福海墅二楼榻榻米区：大片榻榻米、花朵坐垫和绿植，窗外是树" loading="lazy">
         <h3>二楼</h3>
-        <p>木茶桌的茶室、榻榻米、健身房。茶室备了茉莉花茶，可以免费尝一尝。</p>
+        <p>木茶桌的茶室、榻榻米。茶室备了茉莉花茶，可以免费尝一尝。健身房在红花阁二楼，三栋共用。</p>
       </div>
       <div class="floor">
         <img src="img/roof.jpg" alt="有福海墅三楼天台：一张长桌和一把遮阳伞，背后是树和天空" loading="lazy">
@@ -303,7 +308,7 @@ var _hmt = _hmt || [];
     <div class="gym">
       <div class="gym-text">
         <h3>健身房</h3>
-        <p>二楼有一间玻璃隔出来的健身房：跑步机、可调健身凳和哑铃。出差、长住的客人不用出门也能练一练。</p>
+        <p>红花阁二楼有一间玻璃隔出来的健身房：跑步机、可调健身凳和哑铃，三栋住客都能用。出差、长住的客人不用出门也能练一练。</p>
       </div>
       <img src="img/gym1.jpg" alt="有福海墅健身房：玻璃门隔开，里面有跑步机和健身器械" loading="lazy">
       <img src="img/gym2.jpg" alt="有福海墅健身房：窗边的跑步机，旁边是榻榻米" loading="lazy">
@@ -326,7 +331,7 @@ var _hmt = _hmt || [];
         <h2>十几个人，包一整栋</h2>
         <p>公司团建、同学会、家族聚会，整栋包下来，三层楼都是自己人。</p>
         <div class="price-hint in-card">
-          <span class="ph-item"><b>整栋包栋</b>平日 <strong>¥1798</strong>/晚起<em>18 人约 ¥100/人</em></span>
+          <span class="ph-item"><b>整栋包栋</b>平日 <strong>¥1798</strong>/晚起<em>含 14 人，18 人约 ¥111/人</em></span>
           <span class="ph-item"><b>周末 · 节假日</b><strong>¥1988</strong>/晚</span>
           <span class="ph-note">春节另计；多栋同包、连住可电话询价</span>
           <a class="ph-link" href="price.html">看完整房价 →</a>
@@ -334,7 +339,7 @@ var _hmt = _hmt || [];
         <ul class="group-facts">
           <li><b>5 间房 · 9 张床</b>：<span>一栋一般住 18 人左右；人更多可以同时包相邻几栋，提前电话确认</span></li>
           <li><b>一楼</b>：<span>客厅、麻将桌、牌桌</span></li>
-          <li><b>二楼</b>：<span>茶室、榻榻米（健身房在红花阁，三栋共用）</span></li>
+          <li><b>二楼</b>：<span>茶室、榻榻米（健身房在红花阁二楼，三栋共用）</span></li>
           <li><b>三楼天台</b>：<span>户外桌椅，吹海风看日落；烧烤架免费（食材、炭自带）</span></li>
           <li><b>出门就是沙滩</b>：<span>沙滩游戏、大合照、退潮赶海</span></li>
           <li><b>交通</b>：<span>长乐机场约 30 分钟，福州市区约 40 分钟</span></li>
@@ -373,7 +378,7 @@ var _hmt = _hmt || [];
       <li><b>古牌坊、码头</b> <span>码头可以买海鲜，带回来烧烤。</span></li>
       <li><b>打铁花</b> <span>离别墅大约 20 米。场次不固定，看度假村安排，想看的话来之前打电话问一下。</span></li>
       <li><b>暑期泳池</b> <span>度假村游乐场的泳池，只在 7–9 月开放。</span></li>
-      <li><b>岛上采摘</b> <span>一年四季都有：冬春草莓、杨桃，夏天葡萄、西瓜，秋天龙眼、火龙果、洛神花，按斤称重。<a href="guide/caizhai.html">采摘日历</a></span></li>
+      <li><b>岛上采摘</b> <span>一年四季都有：冬春草莓、杨桃，夏天葡萄、西瓜，夏秋龙眼、火龙果，秋天洛神花，按斤称重。<a href="guide/caizhai.html">采摘日历</a></span></li>
       <li><b>长乐游神</b> <span>潭头厚福村每年农历正月初十、正月二十六游神，开车约 30 分钟。</span></li>
     </ul>
     <p class="more"><a href="guide/">琅岐岛攻略：怎么玩、赶海、看日落、带娃、团建 →</a><br><a href="fz/">福州攻略：48小时吃什么、3天怎么走、免费景点、小众去处 →</a></p>
@@ -430,10 +435,7 @@ var _hmt = _hmt || [];
     </div>
     <p>摘自住客在途家、同程等平台留下的公开点评，原话照录，昵称按平台打码显示。</p>
     <div class="reviews">
-      <figure class="review"><blockquote>「出门就是沙滩」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
-      <figure class="review"><blockquote>「独栋别墅，上下两层，空调优秀」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
-      <figure class="review"><blockquote>「宽敞的院子，停车方便还免费」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
-      <figure class="review"><blockquote>「我们小伙伴一起住的特别开心，会推荐朋友来」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
+      <figure class="review"><blockquote>「出门就是沙滩……宽敞的院子，停车方便还免费……我们小伙伴一起住的特别开心，会推荐朋友来」</blockquote><figcaption>E***6 · 途家 · 2026-10</figcaption></figure>
       <figure class="review"><blockquote>「附近是沙滩，有滩涂和礁石小山，很多小小的螃蟹，孩子喜欢」</blockquote><figcaption>石* · 同程 · 2025-08</figcaption></figure>
       <figure class="review"><blockquote>「房东超级贴心，给了详细的周边美食攻略，还贴心准备了儿童餐具，太适合带娃家庭了」</blockquote><figcaption>C***1 · 2025-12</figcaption></figure>
       <figure class="review"><blockquote>「老板娘和老板是一对老夫妻，很和善，下次还会来」</blockquote><figcaption>5***3 · 2026-04</figcaption></figure>

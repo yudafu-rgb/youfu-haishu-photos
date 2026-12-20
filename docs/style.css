@@ -33,7 +33,8 @@ p{margin:0 0 1em}
 .bar nav{display:flex;gap:18px}
 .bar nav a{color:#fff;text-decoration:none;font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.4);padding:10px 0}
 .bar nav a.lang{border:1px solid rgba(255,255,255,.7);padding:10px 10px;border-radius:999px}
-@media (max-width:640px){.bar nav{min-width:0;display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:4px 0}.bar nav::-webkit-scrollbar{display:none}.bar nav a{flex:none}}
+@media (max-width:640px){.bar{gap:12px}.bar .brand{flex:none;white-space:nowrap;font-size:17px;letter-spacing:.06em}.bar .brand img{width:38px}.bar nav{min-width:0;display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:4px 18px 4px 0;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent);mask-image:linear-gradient(to right,#000 80%,transparent)}.bar nav::-webkit-scrollbar{display:none}.bar nav a{flex:none}}
+/* 手机上导航一排放不下：店名不换行，导航可左右滑，右边渐隐提示还有内容 */
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#335 var(--hero,url(img/hero.jpg)) center/cover no-repeat}

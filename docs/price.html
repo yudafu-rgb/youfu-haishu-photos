@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>房价参考_平日周末春节价格_福州琅岐岛海边别墅_有福海墅</title>
-<meta name="description" content="有福海墅房价参考：福州琅岐岛海边独栋别墅，整栋 5 间房 9 张床约 18 人，平日整栋 1798 元/晚，人均约 100 元；单间 388 元起。周末节假日、春节分档挂牌价，连住和团队可电话询价。">
+<meta name="description" content="有福海墅房价参考：福州琅岐岛海边独栋别墅，整栋 5 间房 9 张床，整栋价含 14 人，平日整栋 1798 元/晚，18 人人均约 111 元；单间 388 元起。周末节假日、春节分档挂牌价，连住和团队可电话询价。">
 <link rel="canonical" href="https://youfuhaishu.com/price.html">
 <link rel="alternate" hreflang="zh-CN" href="https://youfuhaishu.com/price.html">
 <link rel="alternate" hreflang="en" href="https://youfuhaishu.com/en/price.html">
 <meta property="og:title" content="房价参考_有福海墅 福州琅岐岛海边别墅">
-<meta property="og:description" content="整栋包下 5 间房 9 张床，平日人均约 100 元/晚；单间 388 元起。平日、周末节假日、春节三档挂牌价。">
+<meta property="og:description" content="整栋包下 5 间房 9 张床，整栋价含 14 人，18 人平日人均约 111 元/晚；单间 388 元起。平日、周末节假日、春节三档挂牌价。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://youfuhaishu.com/price.html">
 <meta property="og:image" content="https://youfuhaishu.com/img/juhua-out.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=20261021">
+<link rel="stylesheet" href="style.css?v=20261221">
 <!-- 流量统计：百度统计 + Google Analytics -->
 <script>
 var _hmt = _hmt || [];
@@ -64,7 +64,7 @@ var _hmt = _hmt || [];
         <div class="whole">
           <span class="label">整栋包下</span>
           <span class="amt"><small>¥</small>1798</span>
-          <span class="per">18 人入住，人均约 100 元/晚</span>
+          <span class="per">含 14 人；18 人共 ¥1998，人均约 111 元/晚</span>
         </div>
         <div class="single">
           <span class="label">单间</span>
@@ -78,7 +78,7 @@ var _hmt = _hmt || [];
         <div class="whole">
           <span class="label">整栋包下</span>
           <span class="amt"><small>¥</small>1988</span>
-          <span class="per">18 人入住，人均约 110 元/晚</span>
+          <span class="per">含 14 人；18 人共 ¥2188，人均约 122 元/晚</span>
         </div>
         <div class="single">
           <span class="label">单间</span>
@@ -92,7 +92,7 @@ var _hmt = _hmt || [];
         <div class="whole">
           <span class="label">整栋包下</span>
           <span class="amt"><small>¥</small>2988</span>
-          <span class="per">18 人入住，人均约 166 元/晚</span>
+          <span class="per">含 14 人；18 人共 ¥3188，人均约 177 元/晚</span>
         </div>
         <div class="single">
           <span class="label">单间</span>
@@ -103,13 +103,27 @@ var _hmt = _hmt || [];
     </div>
     <p class="note">法定假期以国务院公布的日期为准。价格可能调整，以预订时确认的为准。</p>
 
+    <section id="holidays" style="margin:8px 0 28px">
+      <h2>哪些日子按节假日价</h2>
+      <p>除了每周五、周六入住，下面这些日子入住也按周末节假日价；春节（2027 年 2 月 5 日—2 月 20 日）另按春节价。在线预订用的是同一份日期。</p>
+      <p id="holidayList">2026 年 12 月 31 日；2027 年元旦 1 月 1—3 日、清明 4 月 3—5 日、五一 5 月 1—5 日、端午 6 月 9 日、中秋 9 月 15 日、国庆 10 月 1—7 日、12 月 31 日。</p>
+      <p class="note" id="workdayList">调休上班日（1 月 31 日、2 月 14 日、5 月 8 日、9 月 26 日、10 月 9 日）入住照常按星期算。放假日期来自国务院办公厅 2027 年节假日安排。</p>
+    </section>
+    <script src="holidays.js"></script>
+    <script>
+    (function () {
+      var d = window.YF_PRICE_DAYS; if (!d) return;
+      function fmt(iso) { var p = iso.split('-'); return p[0] + ' 年 ' + (+p[1]) + ' 月 ' + (+p[2]) + ' 日'; }
+      document.getElementById('holidayList').textContent = d.HOLIDAYS.map(fmt).join('、') + '。';
+    })();
+    </script>
     <div class="price-cols">
       <section>
         <h2>整栋和单间怎么算</h2>
         <ul>
-          <li><b>整栋包下：</b>一栋 3 层、5 间房、9 张床，住 18 人左右。客厅、茶室、天台整栋独享，包栋客人可以用餐厅自己做饭。</li>
+          <li><b>整栋包下：</b>一栋 3 层、5 间房、9 张床，整栋价含 14 人，最多住 18 人左右。客厅、茶室、天台整栋独享，包栋客人可以用餐厅自己做饭。</li>
           <li><b>单间：</b>大床房基础 2 人，双床房基础 3 人。二楼 201、202 是海景双床房，同样价格。</li>
-          <li><b>加人：</b>超出基础人数每人每晚加 50 元；12 岁以下儿童不算人数；不提供加床。</li>
+          <li><b>加人：</b>超出基础人数每人每晚加 50 元（整栋基础 14 人：4 间双床房各 3 人、大床房 2 人）；12 岁以下儿童不算人数；不提供加床。</li>
           <li><b>三栋可选：</b><a href="juhuage.html">菊花阁</a>（电视）、<a href="honghuage.html">红花阁</a>（投影）、<a href="meiguige.html">玫瑰阁</a>（电视），三栋价格一样，可以一起包。<a href="tuanjian.html">公司团建</a>请提前打电话。</li>
         </ul>
       </section>
