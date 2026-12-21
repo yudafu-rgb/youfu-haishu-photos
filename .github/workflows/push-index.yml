@@ -9,6 +9,8 @@ on:
       files:
         description: '要推的文件，空格分隔，例如 docs/guide/chunjie.html docs/index.html'
         required: true
+permissions:
+  contents: write   # 要提交 工具/baidu_queue.txt
 jobs:
   push:
     runs-on: ubuntu-latest
@@ -31,3 +33,9 @@ jobs:
           else
             python3 工具/push_index.py --changed ${{ github.event.before }} ${{ github.sha }}
           fi
+      - name: 保存百度待推队列
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add 工具/baidu_queue.txt
+          git diff --cached --quiet || { git commit -m "百度待推队列" && git pull --rebase && git push; }

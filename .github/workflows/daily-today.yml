@@ -32,7 +32,11 @@ jobs:
           git add docs/guide docs/fz docs/sitemap.xml docs/daily.js
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else
             git commit -m "Daily update: today.html" && git push && echo "changed=true" >> "$GITHUB_OUTPUT"; fi
-      - if: steps.commit.outputs.changed == 'true' && github.event.schedule != '10 22,4,10 * * *'
+      # 00:10 这次每天都跑：配额刚重置，先补推 工具/baidu_queue.txt 里前一天没推上的，today.html 有变化再一起推
+      - if: github.event.schedule != '10 22,4,10 * * *'
         env:
           BAIDU_TOKEN: ${{ secrets.BAIDU_TOKEN }}
-        run: python3 工具/push_index.py docs/guide/today.html
+        run: |
+          python3 工具/push_index.py ${{ steps.commit.outputs.changed == 'true' && 'docs/guide/today.html' || '' }}
+          git add 工具/baidu_queue.txt
+          git diff --cached --quiet || { git commit -m "百度待推队列" && git pull --rebase && git push; }
