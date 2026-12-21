@@ -1,18 +1,35 @@
 # -*- coding: utf-8 -*-
-"""把 docs/sitemap.xml 里每个页面的 <lastmod> 改成这个页面最后一次提交的日期（北京时间）。
+"""把 docs/sitemap.xml 里每个页面的 <lastmod> 改成这个页面最后一次真实改动的日期（北京时间）。
 daily-today.yml 每天跑；需要完整的 git 历史（checkout 用 fetch-depth: 0）。
+
+注意：计算日期时忽略每日机器人提交（"Daily update: today.html"），
+否则攻略页会因「更新于」日期被每日刷新而天天被提交、日期永远是最近，
+搜索引擎会不信任这个信号。today.html、caizhai.html 本就是每日生成，
+它们的日期照常取最后一次提交（含机器人提交）。
 """
 import os, re, subprocess
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SM = os.path.join(REPO, 'docs', 'sitemap.xml')
 SITE = 'https://youfuhaishu.com/'
+DAILY_PAGES = {'docs/guide/today.html', 'docs/guide/caizhai.html'}
+
+
+def _git_last_date(path, skip_daily):
+    cmd = ['git', 'log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d']
+    if skip_daily:
+        cmd += ['--invert-grep', '--grep=^Daily update']
+    cmd += ['--', path]
+    out = subprocess.run(cmd, capture_output=True, text=True, cwd=REPO,
+                         env={**os.environ, 'TZ': 'Asia/Shanghai'}).stdout
+    return out.strip()
 
 
 def last_date(path):
-    out = subprocess.run(['git', 'log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d', '--', path],
-                         capture_output=True, text=True, cwd=REPO, env={**os.environ, 'TZ': 'Asia/Shanghai'}).stdout
-    return out.strip()
+    if path in DAILY_PAGES:
+        return _git_last_date(path, skip_daily=False)
+    # 忽略每日机器人提交，取最后一次真实改动；查不到再退回含机器人提交的日期
+    return _git_last_date(path, skip_daily=True) or _git_last_date(path, skip_daily=False)
 
 
 def fix(m):
@@ -20,7 +37,8 @@ def fix(m):
     rel = url[len(SITE):]
     path = 'docs/' + (rel + 'index.html' if rel == '' or rel.endswith('/') else rel)
     new = last_date(path) if os.path.exists(os.path.join(REPO, path)) else ''
-    return m.group(0).replace(old, new) if new and new > old else m.group(0)
+    # 直接设为真实改动日期（允许比旧值更早，把此前被每日刷新抬高的日期纠正回来）
+    return m.group(0).replace(old, new) if new else m.group(0)
 
 
 s = open(SM, encoding='utf-8').read()
