@@ -7,7 +7,7 @@ import html, os, sys, json
 REPO = '/tmp/claude-0/s/repo'
 OUT = REPO + '/docs/fz'
 SITE = 'https://youfuhaishu.com'
-CSSV = '20261221'
+CSSV = '20261222'
 CRED = json.load(open(REPO + '/工具/fz_image_credits.json', encoding='utf-8'))
 os.makedirs(OUT, exist_ok=True)
 
