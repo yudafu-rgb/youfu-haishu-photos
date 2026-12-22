@@ -37,7 +37,7 @@ p{margin:0 0 1em}
 /* 手机上导航一排放不下：店名不换行，导航可左右滑，右边渐隐提示还有内容 */
 
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#335 var(--hero,url(img/hero.jpg)) center/cover no-repeat}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#335 var(--hero,url(img/aerial.jpg)) center/cover no-repeat}
 .hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,35,.35) 0%,rgba(10,25,35,0) 35%,rgba(10,25,35,.55) 100%)}
 .hero .inner{position:relative;z-index:2;width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px 56px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
