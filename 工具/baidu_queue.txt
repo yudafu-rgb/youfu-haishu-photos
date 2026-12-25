@@ -1,8 +1,3 @@
-https://youfuhaishu.com/guide/mawei-2days.html
-https://youfuhaishu.com/guide/mawei-chuanzheng.html
-https://youfuhaishu.com/guide/mawei-guzhen.html
-https://youfuhaishu.com/guide/mawei-langqi.html
-https://youfuhaishu.com/guide/nianshu.html
 https://youfuhaishu.com/guide/roselle.html
 https://youfuhaishu.com/guide/sunset.html
 https://youfuhaishu.com/guide/yuandan.html
@@ -19,3 +14,4 @@ https://youfuhaishu.com/yinyue.html
 https://youfuhaishu.com/guide/today.html
 https://youfuhaishu.com/en/
 https://youfuhaishu.com/en/price.html
+https://youfuhaishu.com/youxi.html
