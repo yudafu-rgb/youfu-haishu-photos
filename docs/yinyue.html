@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=20261222">
+<link rel="stylesheet" href="style.css?v=20261021">
 <style>
 .song{display:flex;gap:18px;flex-wrap:wrap;margin:26px 0;padding:18px;border:1px solid rgba(29,42,51,.12);border-radius:14px}
 .song img{width:180px;height:180px;object-fit:cover;border-radius:10px}
@@ -50,15 +50,13 @@ var _hmt = _hmt || [];
 <header class="bar solid">
   <a class="brand" href="./" aria-label="有福海墅 首页"><img src="img/logo.png" alt="有福海墅">有福海墅</a>
   <nav aria-label="页面导航">
-      <a href="/#rooms">房型</a>
-      <a href="/price.html">房价</a>
-      <a href="/tuanjian.html">包栋</a>
-      <a href="/guide/">琅岐攻略</a>
-      <a href="/fz/">福州攻略</a>
-      <a href="/#reviews">住客评价</a>
-      <a href="/booking.html">预订</a>
-      <a href="/en/" class="lang" lang="en">English</a>
-    </nav>
+    <a href="./#rooms">房型</a>
+    <a href="shipin.html">视频</a>
+    <a href="yinyue.html" aria-current="page">原创音乐</a>
+    <a href="jianshen.html">健身</a>
+    <a href="price.html">房价</a>
+    <a href="./#book">预订</a>
+  </nav>
 </header>
 <main class="article" id="main">
   <div class="wrap narrow">
@@ -80,10 +78,28 @@ var _hmt = _hmt || [];
     </div>
 
     <div class="song">
-      <img src="img/music/shetianlang.jpg" alt="《射天狼》封面" loading="lazy">
+      <img src="img/music/dongxiange.jpg" alt="《洞仙歌》封面" loading="lazy">
       <div class="body">
-        <h2>射天狼 朱八八演唱</h2>
-        <audio controls preload="none" src="music/shetianlang.mp3"></audio>
+        <h2>洞仙歌·冰肌玉骨</h2>
+        <p>苏轼词，朱八八演唱。冰肌玉骨，自清凉无汗。</p>
+        <audio controls preload="none" src="music/dongxiange.mp3"></audio>
+        <video controls playsinline preload="none" poster="img/music/dongxiange.jpg" src="video/music/dongxiange-mv.mp4"></video>
+        <video class="tall" controls playsinline preload="none" poster="img/music/dongxiange.jpg" src="video/music/dongxiange-mv-v.mp4"></video>
+        <p class="lyric">冰肌玉骨，自清凉无汗。水殿风来暗香满。绣帘开，一点明月窥人，人未寝，欹枕钗横鬓乱。
+起来携素手，庭户无声，时见疏星渡河汉。试问夜如何？夜已三更，金波淡，玉绳低转。但屈指西风几时来？又不道流年暗中偷换。</p>
+      </div>
+    </div>
+
+    <div class="song">
+      <img src="img/music/shuilongyin.jpg" alt="《水龙吟》封面" loading="lazy">
+      <div class="body">
+        <h2>水龙吟·次韵章质夫杨花词</h2>
+        <p>苏轼词，朱八八演唱。细看来，不是杨花，点点是离人泪。</p>
+        <audio controls preload="none" src="music/shuilongyin.mp3"></audio>
+        <video controls playsinline preload="none" poster="img/music/shuilongyin.jpg" src="video/music/shuilongyin-mv.mp4"></video>
+        <video class="tall" controls playsinline preload="none" poster="img/music/shuilongyin.jpg" src="video/music/shuilongyin-mv-v.mp4"></video>
+        <p class="lyric">似花还似非花，也无人惜从教坠。抛家傍路，思量却是，无情有思。萦损柔肠，困酣娇眼，欲开还闭。梦随风万里，寻郎去处，又还被莺呼起。
+不恨此花飞尽，恨西园落红难缀。晓来雨过，遗踪何在？一池萍碎。春色三分，二分尘土，一分流水。细看来，不是杨花，点点是离人泪。</p>
       </div>
     </div>
 
@@ -190,7 +206,7 @@ var _hmt = _hmt || [];
     </div>
 
     <h2>发布记录</h2>
-    <p>每首歌在各平台的提交与上架状态，更新于 2026-12-21。</p>
+    <p>每首歌在各平台的提交与上架状态，更新于 2026-12-23。</p>
     <table class="rel">
       <tr><th>歌曲</th><th>平台</th><th>状态</th><th>日期</th></tr>
       <tr><td>望江南·超然台作</td><td>网易云音乐（专辑《苏轼词歌》）</td><td>已上架</td><td>2026-12-10</td></tr>
@@ -213,9 +229,9 @@ var _hmt = _hmt || [];
       <tr><td>蝶恋花·春景</td><td>有福海墅官网（本页）</td><td>已发布</td><td>2026-12-20</td></tr>
     <tr><td>卜算子·黄州定慧院寓居作</td><td>网易云音乐/抖音/YouTube 已发布，RouteNote 审核中，汽水排队</td><td>已发布</td><td>2026-12-20</td></tr>
       <tr><td>卜算子·黄州定慧院寓居作</td><td>有福海墅官网（本页）</td><td>已发布</td><td>2026-12-20</td></tr>
-      <tr><td>浣溪沙·游蕲水清泉寺</td><td>网易云音乐（专辑《苏轼词歌》）</td><td>审核中</td><td>2026-12-21 提交</td></tr>
+      <tr><td>浣溪沙·游蕲水清泉寺</td><td>网易云音乐（专辑《苏轼词歌》）</td><td>已上架</td><td>2026-12-21</td></tr>
       <tr><td>浣溪沙·游蕲水清泉寺</td><td>网易云音乐 Mlog（MV 横版+竖版）</td><td>已发布</td><td>2026-12-21</td></tr>
-      <tr><td>浣溪沙·游蕲水清泉寺</td><td>抖音（MV 竖版）</td><td>定时发布</td><td>2026-12-23 20:00（北京时间）</td></tr>
+      <tr><td>浣溪沙·游蕲水清泉寺</td><td>抖音（MV 竖版）</td><td>已发布</td><td>2026-12-23</td></tr>
       <tr><td>浣溪沙·游蕲水清泉寺</td><td>YouTube（MV 横版）</td><td>已发布</td><td>2026-12-21</td></tr>
       <tr><td>浣溪沙·游蕲水清泉寺</td><td>RouteNote 海外发行（Apple Music、Spotify 等）</td><td>审核中</td><td>2026-12-21 提交</td></tr>
       <tr><td>浣溪沙·游蕲水清泉寺</td><td>有福海墅官网（本页）</td><td>已发布</td><td>2026-12-21</td></tr>
@@ -225,7 +241,6 @@ var _hmt = _hmt || [];
       <tr><td>江城子·密州出猎</td><td>YouTube（MV 横版）</td><td>已发布</td><td>2026-12-21</td></tr>
       <tr><td>江城子·密州出猎</td><td>RouteNote 海外发行（Apple Music、Spotify 等）</td><td>审核中</td><td>2026-12-21 提交</td></tr>
       <tr><td>江城子·密州出猎</td><td>有福海墅官网（本页）</td><td>已发布</td><td>2026-12-21</td></tr>
-      <tr><td>射天狼</td><td>有福海墅官网（本页）</td><td>已发布</td><td>2026-12-24</td></tr>
     </table>
 
     <p>说明：本页歌曲为 AI 辅助制作（伴奏与 MV 画面 AI 生成），本人演唱；词为苏轼原作。</p>
@@ -237,7 +252,6 @@ var _hmt = _hmt || [];
     <span>有福海墅 · 福州开发区金鸡度假有限公司</span>
     <span>福建省福州市马尾区琅岐镇龙鼓度假村101号</span>
   </div>
-  <div class="wrap" style="justify-content:center;margin-top:12px"><a href="/shipin.html">视频</a> · <a href="/yinyue.html">原创音乐</a> · <a href="/jianshen.html">健身</a> · <a href="/yangsheng.html">养生</a></div>
   <div class="wrap" style="justify-content:center;margin-top:12px"><a href="http://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026044308号</a></div>
   <div class="wrap" style="justify-content:center;margin-top:12px"><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=35010502000490" target="_blank" rel="noopener">闽公网安备35010502000490号</a></div>
 </footer>
