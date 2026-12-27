@@ -263,10 +263,35 @@ const KEY=&#x27;ganhai-proto-v1&#x27;;
 const today=()=&gt;{const d=new Date();return d.getFullYear()+&#x27;-&#x27;+String(d.getMonth()+1).padStart(2,&#x27;0&#x27;)+&#x27;-&#x27;+String(d.getDate()).padStart(2,&#x27;0&#x27;)};
 const SCHEMA=4;
 let S={schema:SCHEMA,legacy:null,visits:{},byMode:{},unlocked:1,starts:0,wins:0,fails:0,restarts:0,ads:{slot:0,tide:0,undo:0},adCancel:0,best:{},mode:&#x27;touch&#x27;,days:[],daily:{},failWhy:{full:0,tide:0},revive:0,reviveWin:0,perDay:{},dailyTries:{},demos:0};
-try{const raw=localStorage.getItem(KEY);if(raw){const old=JSON.parse(raw);if(old.schema===SCHEMA)S=Object.assign(S,old);else{const{legacy,...rest}=old;S.legacy={from:&#x27;旧版（v3 及更早）&#x27;,savedAt:today(),data:rest}}}}catch(e){}
+let readBad=false;
+const isObj=x=&gt;x!==null&amp;&amp;typeof x===&#x27;object&#x27;&amp;&amp;!Array.isArray(x);
+const num=x=&gt;typeof x===&#x27;number&#x27;&amp;&amp;isFinite(x)&amp;&amp;x&gt;=0;
+const numMap=o=&gt;o===undefined||(isObj(o)&amp;&amp;Object.values(o).every(num));
+const validV4=o=&gt;isObj(o)&amp;&amp;Array.isArray(o.days)&amp;&amp;o.days.every(d=&gt;typeof d===&#x27;string&#x27;)
+ &amp;&amp;[&#x27;visits&#x27;,&#x27;byMode&#x27;,&#x27;best&#x27;,&#x27;ads&#x27;,&#x27;daily&#x27;,&#x27;failWhy&#x27;,&#x27;perDay&#x27;,&#x27;dailyTries&#x27;].every(k=&gt;o[k]===undefined||isObj(o[k]))
+ &amp;&amp;[&#x27;unlocked&#x27;,&#x27;starts&#x27;,&#x27;wins&#x27;,&#x27;fails&#x27;,&#x27;restarts&#x27;,&#x27;adCancel&#x27;,&#x27;revive&#x27;,&#x27;reviveWin&#x27;,&#x27;demos&#x27;].every(k=&gt;o[k]===undefined||num(o[k]))
+ &amp;&amp;(o.unlocked===undefined||(Number.isInteger(o.unlocked)&amp;&amp;o.unlocked&gt;=1&amp;&amp;o.unlocked&lt;=10))
+ &amp;&amp;numMap(o.visits)&amp;&amp;numMap(o.perDay)&amp;&amp;numMap(o.dailyTries)
+ &amp;&amp;(o.ads===undefined||[&#x27;slot&#x27;,&#x27;tide&#x27;,&#x27;undo&#x27;].every(k=&gt;num(o.ads[k])))
+ &amp;&amp;(o.failWhy===undefined||[&#x27;full&#x27;,&#x27;tide&#x27;].every(k=&gt;o.failWhy[k]===undefined||num(o.failWhy[k])))
+ &amp;&amp;(o.byMode===undefined||Object.entries(o.byMode).every(([k,v])=&gt;(k===&#x27;touch&#x27;||k===&#x27;drown&#x27;)&amp;&amp;isObj(v)&amp;&amp;[&#x27;starts&#x27;,&#x27;wins&#x27;,&#x27;fails&#x27;].every(f=&gt;num(v[f]))))
+ &amp;&amp;(o.best===undefined||Object.entries(o.best).every(([k,v])=&gt;/^([0-9]|daily)$/.test(k)&amp;&amp;isObj(v)&amp;&amp;num(v.st)&amp;&amp;num(v.fast!==undefined?v.fast:v.t)))
+ &amp;&amp;(o.daily===undefined||Object.values(o.daily).every(isObj))
+ &amp;&amp;(o.mode===undefined||o.mode===&#x27;touch&#x27;||o.mode===&#x27;drown&#x27;);
+try{
+ const raw=localStorage.getItem(KEY);
+ if(raw!==null&amp;&amp;raw!==undefined){
+  let old;try{old=JSON.parse(raw)}catch(e){old=undefined;readBad=true}
+  if(!readBad){
+   if(!isObj(old))readBad=true;
+   else if(old.schema===SCHEMA){if(validV4(old))S=Object.assign(S,old);else readBad=true}
+   else{const{legacy,...rest}=old;S.legacy={from:&#x27;旧版（v3 及更早）&#x27;,savedAt:today(),data:rest}}
+  }
+ }
+}catch(e){readBad=true}
 S.visits[today()]=(S.visits[today()]||0)+1;
 for(const k of [&#x27;failWhy&#x27;,&#x27;perDay&#x27;,&#x27;dailyTries&#x27;,&#x27;byMode&#x27;])S[k]=S[k]||{};S.failWhy.full=S.failWhy.full||0;S.failWhy.tide=S.failWhy.tide||0;S.revive=S.revive||0;S.reviveWin=S.reviveWin||0;S.demos=S.demos||0;
-const save=()=&gt;{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};save();
+let storeOK=true;const save=()=&gt;{if(readBad)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storeOK=false}};save();
 let G=null,last=0,toastT=0,pending=null;
 const GRACE=3;
 
@@ -380,9 +405,16 @@ function menu(){if(G&amp;&amp;G.demo&amp;&amp;G.state===&#x27;play&#x27;){stopDe
  $(&#x27;unlock&#x27;).onclick=()=&gt;{S.unlocked=10;save();menu()};$(&#x27;stats&#x27;).onclick=stats;
  const r=$(&#x27;resume&#x27;);if(r)r.onclick=()=&gt;{closeOv();G.state=&#x27;play&#x27;};const dm=$(&#x27;demo&#x27;);if(dm)dm.onclick=()=&gt;demo()}
 function statsText(){const far=Math.max(0,...Object.keys(S.best).filter(k=&gt;k!==&#x27;daily&#x27;).map(k=&gt;+k+1));const bm=Object.entries(S.byMode).map(([k,v])=&gt;(k===&#x27;touch&#x27;?&#x27;碰到就输&#x27;:&#x27;淹了不能捡&#x27;)+&#x27; 开局 &#x27;+v.starts+&#x27;、过关 &#x27;+v.wins+&#x27;、失败 &#x27;+v.fails).join(&#x27;；&#x27;)||&#x27;无&#x27;;const bs=Object.entries(S.best).map(([k,v])=&gt;(k===&#x27;daily&#x27;?&#x27;每日&#x27;:&#x27;第&#x27;+(+k+1)+&#x27;关&#x27;)+&#x27; 最快 &#x27;+(v.fast??v.t)+&#x27; 秒、最高 &#x27;+v.st+&#x27; 星&#x27;).join(&#x27;；&#x27;)||&#x27;无&#x27;;
- return &#x27;《今天赶海吗》试玩记录\n真正玩了的日子（点过海货）：&#x27;+S.days.length+&#x27; 天（&#x27;+(S.days.join(&#x27;、&#x27;)||&#x27;无&#x27;)+&#x27;）\n打开过页面的日子：&#x27;+Object.entries(S.visits).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 次&#x27;).join(&#x27;，&#x27;)+&#x27;\n开局 &#x27;+S.starts+&#x27; 次，过关 &#x27;+S.wins+&#x27; 次，失败 &#x27;+S.fails+&#x27; 次，重开 &#x27;+S.restarts+&#x27; 次\n最远过到第 &#x27;+far+&#x27; 关，每日一潮赶完 &#x27;+Object.keys(S.daily).length+&#x27; 天\n失败原因：桶满 &#x27;+S.failWhy.full+&#x27; 次，涨潮 &#x27;+S.failWhy.tide+&#x27; 次\n点模拟视频 &#x27;+(S.ads.slot+S.ads.tide+S.ads.undo)+&#x27; 次（多一格 &#x27;+S.ads.slot+&#x27;，退潮 &#x27;+S.ads.tide+&#x27;，撤回 &#x27;+S.ads.undo+&#x27;），中途不看 &#x27;+S.adCancel+&#x27; 次\n失败后看视频复活 &#x27;+S.revive+&#x27; 次，复活后过关 &#x27;+S.reviveWin+&#x27; 次\n每天开局：&#x27;+Object.entries(S.perDay).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 局&#x27;).join(&#x27;，&#x27;)+&#x27;\n每日一潮开局（北京日期）：&#x27;+(Object.entries(S.dailyTries).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 次&#x27;).join(&#x27;，&#x27;)||&#x27;无&#x27;)+&#x27;\n分规则统计：&#x27;+bm+&#x27;\n最好成绩（最快用时和最高星级分开记）：&#x27;+bs+&#x27;\n看参考解法 &#x27;+S.demos+&#x27; 次（不计入以上任何数字）\n当前涨潮规则：&#x27;+(S.mode===&#x27;touch&#x27;?&#x27;碰到就输&#x27;:&#x27;淹了不能捡&#x27;)+&#x27;；生成器 &#x27;+GEN_VER+&#x27;；原型 v4.2；记录格式 v&#x27;+SCHEMA+(S.legacy?&#x27;\n（旧版记录已单独保留，不计入以上数字）&#x27;:&#x27;&#x27;)}
-function stats(){show(&#x27;&lt;h3&gt;试玩记录&lt;/h3&gt;&lt;p class=&quot;how&quot;&gt;复制下面这段发给开发的人就行。&lt;/p&gt;&lt;textarea id=&quot;st&quot; readonly&gt;&#x27;+statsText()+&#x27;&lt;/textarea&gt;&lt;div class=&quot;btns&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;go&quot; id=&quot;cp&quot;&gt;复制&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;back&quot;&gt;返回&lt;/button&gt;&lt;/div&gt;&#x27;);
- $(&#x27;cp&#x27;).onclick=()=&gt;{const t=$(&#x27;st&#x27;);navigator.clipboard?.writeText(t.value).then(()=&gt;say(&#x27;已复制&#x27;)).catch(()=&gt;{t.select();say(&#x27;请长按选中后复制&#x27;)})??(t.select(),say(&#x27;请长按选中后复制&#x27;))};$(&#x27;back&#x27;).onclick=menu}
+ return &#x27;《今天赶海吗》试玩记录\n真正玩了的日子（点过海货）：&#x27;+S.days.length+&#x27; 天（&#x27;+(S.days.join(&#x27;、&#x27;)||&#x27;无&#x27;)+&#x27;）\n打开过页面的日子：&#x27;+Object.entries(S.visits).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 次&#x27;).join(&#x27;，&#x27;)+&#x27;\n开局 &#x27;+S.starts+&#x27; 次，过关 &#x27;+S.wins+&#x27; 次，失败 &#x27;+S.fails+&#x27; 次，重开 &#x27;+S.restarts+&#x27; 次\n最远过到第 &#x27;+far+&#x27; 关，每日一潮赶完 &#x27;+Object.keys(S.daily).length+&#x27; 天\n失败原因：桶满 &#x27;+S.failWhy.full+&#x27; 次，涨潮 &#x27;+S.failWhy.tide+&#x27; 次\n点模拟视频 &#x27;+(S.ads.slot+S.ads.tide+S.ads.undo)+&#x27; 次（多一格 &#x27;+S.ads.slot+&#x27;，退潮 &#x27;+S.ads.tide+&#x27;，撤回 &#x27;+S.ads.undo+&#x27;），中途不看 &#x27;+S.adCancel+&#x27; 次\n失败后看视频复活 &#x27;+S.revive+&#x27; 次，复活后过关 &#x27;+S.reviveWin+&#x27; 次\n每天开局：&#x27;+Object.entries(S.perDay).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 局&#x27;).join(&#x27;，&#x27;)+&#x27;\n每日一潮开局（北京日期）：&#x27;+(Object.entries(S.dailyTries).map(([k,v])=&gt;k+&#x27; &#x27;+v+&#x27; 次&#x27;).join(&#x27;，&#x27;)||&#x27;无&#x27;)+&#x27;\n分规则统计：&#x27;+bm+&#x27;\n最好成绩（最快用时和最高星级分开记）：&#x27;+bs+&#x27;\n看参考解法 &#x27;+S.demos+&#x27; 次（不计入以上任何数字）\n当前涨潮规则：&#x27;+(S.mode===&#x27;touch&#x27;?&#x27;碰到就输&#x27;:&#x27;淹了不能捡&#x27;)+&#x27;；生成器 &#x27;+GEN_VER+&#x27;；原型 v4.6；记录格式 v&#x27;+SCHEMA+(S.legacy?&#x27;\n（旧版记录已单独保留，不计入以上数字）&#x27;:&#x27;&#x27;)}
+function stats(){const warn=(readBad?&#x27;&lt;p class=&quot;note&quot;&gt;旧记录未能读取，已保留原数据，本次记录请先复制。&lt;/p&gt;&#x27;:&#x27;&#x27;)+(storeOK||readBad?&#x27;&#x27;:&#x27;&lt;p class=&quot;note&quot;&gt;本页无法保存记录：关掉或刷新后数字会归零。下面是这一次打开以来的数字，请现在就复制发出。&lt;/p&gt;&#x27;);
+ show(&#x27;&lt;h3&gt;试玩记录&lt;/h3&gt;&lt;p class=&quot;how&quot;&gt;点「复制」；复制不了就点一下下面的框，全选后复制。&lt;/p&gt;&#x27;+warn+&#x27;&lt;textarea id=&quot;st&quot; readonly rows=&quot;14&quot; style=&quot;min-height:260px&quot;&gt;&lt;/textarea&gt;&lt;div class=&quot;btns&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;go&quot; id=&quot;cp&quot;&gt;复制&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;back&quot;&gt;返回&lt;/button&gt;&lt;/div&gt;&#x27;);
+ const t=$(&#x27;st&#x27;);t.value=statsText();
+ const selAll=()=&gt;{t.focus();t.select();try{t.setSelectionRange(0,t.value.length)}catch(e){}};
+ t.onclick=selAll;t.onfocus=selAll;
+ const legacy=()=&gt;{selAll();let ok=false;try{ok=document.execCommand(&#x27;copy&#x27;)}catch(e){}return ok};
+ $(&#x27;cp&#x27;).onclick=()=&gt;{const done=ok=&gt;say(ok?&#x27;已复制全部&#x27;:&#x27;没能自动复制：已全选，请长按选「复制」&#x27;,ok?1400:3500);
+  if(navigator.clipboard&amp;&amp;navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(()=&gt;done(true)).catch(()=&gt;done(legacy()))}else done(legacy())};
+ $(&#x27;back&#x27;).onclick=menu}
 let demoT=0;
 function stopDemo(){clearTimeout(demoT);demoT=0}
 function demo(){const id=G.id;start(id,false,true);S.demos++;save();say(&#x27;参考解法：按每次 &#x27;+G.p.sl+&#x27; 秒的节奏自动玩&#x27;,2200);
